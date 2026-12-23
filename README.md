@@ -27,6 +27,8 @@ Building **Seed Tools** — small practical digital kits, free proof engines and
 
 Request first via the public issue tracker (https://github.com/drrtw2000-coder/nonpagebench-store/issues) — never include secrets. Agree written acceptance criteria; a tested sandbox artifact is built at **$0 upfront**; you pay only after accepting it. Private Polar checkout links are issued only after written acceptance; no public buy button is shown.
 
+**Worked $249 specimen (NOT a client order):** [https://drrtw2000-coder.github.io/verified-build-clearinghouse/specimen-249.html](https://drrtw2000-coder.github.io/verified-build-clearinghouse/specimen-249.html) — Webhook HMAC Verifier, 7 files, 12/12 tests pass, real 8,739-byte ZIP + SHA-256 manifest.
+
 - **$249 Verified Build** — small focused build/artifact.
 - **$299 Repo Agent Hardening PR** — agent configuration, hooks, secret handling, CI/SARIF policy, specific code changes (not a penetration test or security certification).
 - **$499 Workers + Polar Micro-App** — Cloudflare Workers API + Polar checkout/webhook starter build (buyer supplies Cloudflare/Polar accounts).
